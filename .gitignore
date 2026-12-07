@@ -30,8 +30,13 @@ vite.config.*.timestamp-*
 # Cloudflare Wrangler
 .wrangler/
 
-# recherches publiques temporaires
-# Clés et recherches Dexie Cloud
-.firecrawl/
-dexie-cloud.key
+# Cloudflare et Dexie Cloud : secrets locaux
 .dev.vars
+dexie-cloud.key
+
+# recherches publiques temporaires (Firecrawl)
+.firecrawl/
+
+# sauvegardes de projets et page d'import ponctuelle, propres à un navigateur
+/projets-retrouves/
+/public/recuperer-projets.html
